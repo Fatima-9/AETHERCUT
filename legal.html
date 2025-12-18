@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mentions Légales & Confidentialité - Aether Cut</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: #0f172a;
+        color: white;
+      }
+      /* Style pour la sidebar active */
+      .legal-link:hover {
+        color: #60a5fa;
+        padding-left: 4px;
+      }
+      .legal-section {
+        scroll-margin-top: 100px;
+        padding-bottom: 60px;
+        border-bottom: 1px solid #1e293b;
+        margin-bottom: 60px;
+      }
+      h2 {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: white;
+        margin-bottom: 1.5rem;
+      }
+      h3 {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: #94a3b8;
+        margin-top: 1.5rem;
+        margin-bottom: 0.5rem;
+      }
+      p {
+        color: #cbd5e1;
+        line-height: 1.7;
+        margin-bottom: 1rem;
+      }
+      ul {
+        list-style-type: disc;
+        padding-left: 1.5rem;
+        color: #cbd5e1;
+        margin-bottom: 1rem;
+      }
+    </style>
+  </head>
+  <body class="antialiased">
+    <nav
+      class="flex items-center justify-between px-8 py-4 bg-slate-900/95 backdrop-blur fixed w-full z-50 border-b border-slate-700"
+    >
+      <a
+        href="index.html"
+        class="flex items-center gap-2 hover:opacity-80 transition"
+      >
+        <img src="logo.png" alt="Logo Aether Cut" class="h-10 w-auto" />
+        <span class="text-xl font-bold tracking-tighter text-white"
+          >AETHER<span class="text-blue-400">CUT</span></span
+        >
+      </a>
+      <a
+        href="index.html"
+        class="text-sm font-medium text-slate-400 hover:text-white transition flex items-center"
+      >
+        <i class="fas fa-arrow-left mr-2"></i> Retour au site
+      </a>
+    </nav>
+
+    <div class="container mx-auto px-6 pt-32 pb-20 max-w-6xl">
+      <div class="grid grid-cols-1 lg:grid-cols-4 gap-12">
+        <aside class="hidden lg:block lg:col-span-1">
+          <div
+            class="sticky top-32 bg-slate-800/50 p-6 rounded-xl border border-slate-700 backdrop-blur-sm"
+          >
+            <h3
+              class="text-xs font-bold text-blue-400 uppercase tracking-widest mb-4 !mt-0"
+            >
+              Documents Légaux
+            </h3>
+            <nav class="space-y-3 flex flex-col text-sm text-slate-400">
+              <a href="#mentions" class="legal-link transition-all"
+                >Mentions Légales</a
+              >
+              <a href="#confidentialite" class="legal-link transition-all"
+                >Politique de Confidentialité</a
+              >
+              <a href="#cookies" class="legal-link transition-all"
+                >Politique Cookies</a
+              >
+              <a href="#cgu" class="legal-link transition-all"
+                >CGU (Utilisation)</a
+              >
+              <a href="#cgv" class="legal-link transition-all">CGV (Vente)</a>
+            </nav>
+          </div>
+        </aside>
+
+        <main
+          class="lg:col-span-3 bg-slate-800 p-8 md:p-12 rounded-2xl border border-slate-700 shadow-xl"
+        >
+          <h1 class="text-3xl font-bold mb-10 pb-4 border-b border-slate-600">
+            Centre de Conformité
+          </h1>
+
+          <section id="mentions" class="legal-section">
+            <h2>1. Mentions Légales</h2>
+            <p>
+              Conformément aux dispositions de la loi n° 2004-575 du 21 juin
+              2004 pour la confiance en l'économie numérique, il est précisé aux
+              utilisateurs du site Aether Cut l'identité des différents
+              intervenants dans le cadre de sa réalisation et de son suivi.
+            </p>
+
+            <h3>Édition du site</h3>
+            <p>
+              Le présent site, accessible à l’URL www.aethercut.com (le « Site
+              »), est édité par :
+            </p>
+            <p>
+              <strong>AETHER CUT SAS</strong>, société au capital de 10 000
+              euros, inscrite au R.C.S. de PARIS sous le numéro 123 456 789.<br />
+              Siège social : 123 Avenue de l'Innovation, 75000 Paris.<br />
+              Numéro de TVA Intracommunautaire : FR 12 123456789.
+            </p>
+
+            <h3>Directeur de publication</h3>
+            <p>
+              Le Directeur de la publication du Site est
+              <strong>[TON NOM]</strong>.
+            </p>
+
+            <h3>Hébergement</h3>
+            <p>
+              Le Site est hébergé par la société Vercel Inc., située au 340 S
+              Lemon Ave #4133 Walnut, CA 91789, USA.
+            </p>
+          </section>
+
+          <section id="confidentialite" class="legal-section">
+            <h2>2. Politique de Confidentialité</h2>
+            <p>
+              Aether Cut s'engage à ce que la collecte et le traitement de vos
+              données, effectués à partir du site, soient conformes au règlement
+              général sur la protection des données (RGPD) et à la loi
+              Informatique et Libertés.
+            </p>
+
+            <h3>Données collectées</h3>
+            <p>
+              Nous collectons les données suivantes via notre formulaire de
+              contact et lors de la création de compte :
+            </p>
+            <ul>
+              <li>Identité (Nom, Prénom)</li>
+              <li>Coordonnées (Adresse email)</li>
+              <li>Données techniques (Adresse IP, Logs de connexion)</li>
+            </ul>
+
+            <h3>Finalité des données</h3>
+            <p>
+              Vos données sont traitées pour : la gestion de votre compte
+              client, le support technique, et l'envoi d'informations
+              commerciales (uniquement si vous avez coché la case dédiée).
+            </p>
+
+            <h3>Vos droits</h3>
+            <p>
+              Vous disposez d'un droit d'accès, de rectification, de suppression
+              et de portabilité de vos données. Pour exercer ces droits,
+              contactez notre DPO à : <strong>privacy@aethercut.com</strong>.
+            </p>
+          </section>
+
+          <section id="cookies" class="legal-section">
+            <h2>3. Politique Cookies</h2>
+            <p>
+              Un "cookie" est un petit fichier informatique, un traceur. Il
+              permet d'analyser le comportement des usagers lors de la visite
+              d'un site internet.
+            </p>
+
+            <h3>Types de cookies utilisés</h3>
+            <ul>
+              <li>
+                <strong>Cookies strictement nécessaires :</strong>
+                Indispensables au fonctionnement du logiciel (ex: maintien de la
+                connexion).
+              </li>
+              <li>
+                <strong>Cookies analytiques :</strong> Pour mesurer l'audience
+                (Google Analytics, anonymisé).
+              </li>
+            </ul>
+
+            <h3>Gestion des préférences</h3>
+            <p>
+              Lors de votre première visite, un bandeau vous informe de la
+              présence de ces cookies. Vous pouvez à tout moment configurer
+              votre navigateur pour les refuser.
+            </p>
+          </section>
+
+          <section id="cgu" class="legal-section">
+            <h2>4. Conditions Générales d'Utilisation (CGU)</h2>
+            <p>
+              L'utilisation du site implique l'acceptation pleine et entière des
+              conditions générales d'utilisation ci-après décrites.
+            </p>
+
+            <h3>Accès au service</h3>
+            <p>
+              Le service est accessible gratuitement à tout utilisateur
+              disposant d'un accès à internet pour la version "Starter".
+              L'éditeur met en œuvre tous les moyens pour assurer un accès de
+              qualité au service, mais n'est tenu à aucune obligation de
+              résultat.
+            </p>
+
+            <h3>Propriété intellectuelle</h3>
+            <p>
+              Les marques, logos, signes ainsi que tous les contenus du site
+              (textes, images, son) font l'objet d'une protection par le Code de
+              la propriété intellectuelle. Toute reproduction totale ou
+              partielle est interdite.
+            </p>
+          </section>
+
+          <section id="cgv" class="legal-section !border-none !mb-0 !pb-0">
+            <h2>5. Conditions Générales de Vente (CGV)</h2>
+
+            <h3>Prix et Paiement</h3>
+            <p>
+              Les prix de nos abonnements (Pro, Studio) sont indiqués en euros,
+              toutes taxes comprises. Le paiement est exigible immédiatement à
+              la commande par carte bancaire via notre prestataire sécurisé
+              Stripe.
+            </p>
+
+            <h3>Durée et Résiliation</h3>
+            <p>
+              Les abonnements sont souscrits pour une durée d'un mois,
+              renouvelable par tacite reconduction. L'utilisateur peut résilier
+              son abonnement à tout moment depuis son espace client.
+            </p>
+
+            <h3>Droit de rétractation</h3>
+            <p>
+              Conformément à l’article L221-28 du Code de la consommation, le
+              droit de rétractation ne peut être exercé pour les contrats de
+              fourniture d'un contenu numérique non fourni sur un support
+              matériel dont l'exécution a commencé après accord préalable du
+              consommateur (utilisation immédiate du logiciel).
+            </p>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <footer
+      class="bg-black py-8 border-t border-slate-800 text-center text-slate-500 text-sm"
+    >
+      <p>&copy; 2024 Aether Cut AI. Tous droits réservés.</p>
+    </footer>
+  </body>
+</html>

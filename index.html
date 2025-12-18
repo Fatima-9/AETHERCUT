@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aether Cut AI - Le Montage Révolutionnaire</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      /* Configuration de base et polices */
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: #0f172a;
+        color: white;
+        overflow-x: hidden;
+      }
+
+      /* Effet de texte dégradé */
+      .gradient-text {
+        background: linear-gradient(to right, #60a5fa, #34d399);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      /* Animation de fond subtile */
+      .bg-grid {
+        background-size: 40px 40px;
+        background-image: linear-gradient(
+            to right,
+            rgba(255, 255, 255, 0.05) 1px,
+            transparent 1px
+          ),
+          linear-gradient(
+            to bottom,
+            rgba(255, 255, 255, 0.05) 1px,
+            transparent 1px
+          );
+      }
+    </style>
+  </head>
+  <body class="antialiased relative">
+    <nav
+      class="flex items-center justify-between px-8 py-4 bg-slate-900/90 backdrop-blur-md fixed w-full z-50 border-b border-slate-700"
+    >
+      <a
+        href="index.html"
+        class="flex items-center gap-2 hover:opacity-80 transition"
+      >
+        <img src="logo.png" alt="Logo Aether Cut" class="h-10 w-auto" />
+        <span class="text-xl font-bold tracking-tighter text-white"
+          >AETHER<span class="text-blue-400">CUT</span></span
+        >
+      </a>
+      <div class="hidden md:flex space-x-8 text-sm font-medium">
+        <a href="index.html" class="text-blue-400">Accueil</a>
+        <a
+          href="products.html"
+          class="text-slate-300 hover:text-blue-400 transition"
+          >Nos Offres</a
+        >
+        <a
+          href="contact.html"
+          class="text-slate-300 hover:text-blue-400 transition"
+          >Contact</a
+        >
+      </div>
+      <a
+        href="#"
+        class="bg-slate-800 text-slate-400 border border-slate-700 px-5 py-2 rounded-full text-sm font-bold cursor-not-allowed opacity-60"
+      >
+        Connexion
+      </a>
+    </nav>
+
+    <header
+      class="relative pt-40 pb-20 px-6 text-center lg:pt-52 lg:pb-32 bg-grid"
+    >
+      <div
+        class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-blue-600/20 rounded-full blur-[100px] -z-10"
+      ></div>
+
+      <div
+        class="inline-block mb-6 px-4 py-1.5 rounded-full bg-blue-900/30 border border-blue-500/30 text-blue-400 text-xs font-bold uppercase tracking-wider"
+      >
+        Nouveau : Version Beta Disponible
+      </div>
+
+      <h1
+        class="text-5xl md:text-7xl font-extrabold tracking-tight mb-8 leading-tight"
+      >
+        Montez vos vidéos <br />
+        à la vitesse de la <span class="gradient-text">Pensée</span>.
+      </h1>
+
+      <p
+        class="text-slate-400 text-lg md:text-xl max-w-2xl mx-auto mb-12 leading-relaxed"
+      >
+        La première IA au monde qui comprend l'émotion de vos rushs. Transformez
+        des heures d'enregistrement en pépites virales pour TikTok et YouTube en
+        un clic.
+      </p>
+
+      <div class="flex flex-col sm:flex-row justify-center gap-4">
+        <a
+          href="products.html"
+          class="bg-blue-600 text-white px-8 py-4 rounded-full font-bold hover:bg-blue-500 hover:shadow-[0_0_20px_rgba(37,99,235,0.5)] transition duration-300"
+        >
+          Voir les offres
+        </a>
+        <a
+          href="#spot-pub"
+          class="border border-slate-600 bg-slate-900/50 backdrop-blur px-8 py-4 rounded-full font-bold hover:bg-slate-800 transition"
+        >
+          <i class="fas fa-play mr-2 text-xs"></i> Voir la Publicité
+        </a>
+      </div>
+    </header>
+
+    <section id="spot-pub" class="py-20 bg-slate-900 border-t border-slate-800">
+      <div class="container mx-auto px-6">
+        <div class="flex flex-col items-center">
+          <div class="mb-8 text-center">
+            <h2 class="text-3xl font-bold text-white">Découvrez Aether Cut</h2>
+            <p class="text-slate-400 mt-2">Spot publicitaire officiel (30s)</p>
+          </div>
+
+          <div
+            class="w-full max-w-4xl aspect-video bg-black rounded-3xl shadow-[0_0_50px_rgba(59,130,246,0.2)] overflow-hidden relative group border border-slate-700 ring-1 ring-slate-600"
+          >
+            <div
+              id="video-overlay"
+              class="absolute inset-0 bg-slate-800 flex items-center justify-center group-hover:bg-slate-800/80 transition z-10 cursor-pointer"
+            >
+              <div class="text-center">
+                <button
+                  id="video-play-button"
+                  class="bg-white text-black w-20 h-20 rounded-full flex items-center justify-center pl-1 hover:scale-110 transition shadow-lg mb-4 mx-auto"
+                  type="button"
+                >
+                  <i class="fas fa-play text-3xl"></i>
+                </button>
+                <p
+                  class="text-sm font-mono text-slate-400 uppercase tracking-widest"
+                >
+                  Lancer la Publicité
+                </p>
+              </div>
+            </div>
+            <video
+              id="pub-video"
+              src="video/pub.mp4"
+              class="absolute inset-0 w-full h-full object-cover"
+              controls
+            ></video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24 px-6 relative overflow-hidden">
+      <div class="container mx-auto max-w-6xl">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4">
+            Pourquoi c'est unique au monde ?
+          </h2>
+          <p class="text-slate-400">
+            Les fonctionnalités que les autres logiciels n'ont pas.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div
+            class="p-8 bg-slate-800/50 backdrop-blur rounded-2xl border border-slate-700 hover:border-blue-500/50 transition duration-300 group"
+          >
+            <div
+              class="w-14 h-14 bg-blue-900/30 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition"
+            >
+              <i class="fas fa-brain text-2xl text-blue-400"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-3 text-white">
+              Montage Émotionnel
+            </h3>
+            <p class="text-slate-400 leading-relaxed">
+              Ne sélectionnez plus des "plans", sélectionnez une "ambiance".
+              L'IA scanne les visages et les voix pour monter selon l'émotion
+              voulue (Drôle, Triste, Épique).
+            </p>
+          </div>
+
+          <div
+            class="p-8 bg-slate-800/50 backdrop-blur rounded-2xl border border-slate-700 hover:border-purple-500/50 transition duration-300 group"
+          >
+            <div
+              class="w-14 h-14 bg-purple-900/30 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition"
+            >
+              <i class="fas fa-mobile-alt text-2xl text-purple-400"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-3 text-white">
+              Cross-Platform Auto
+            </h3>
+            <p class="text-slate-400 leading-relaxed">
+              Vous montez pour YouTube (16:9) ? Aether génère automatiquement la
+              version TikTok (9:16) en gardant le sujet au centre de l'action.
+            </p>
+          </div>
+
+          <div
+            class="p-8 bg-slate-800/50 backdrop-blur rounded-2xl border border-slate-700 hover:border-green-500/50 transition duration-300 group"
+          >
+            <div
+              class="w-14 h-14 bg-green-900/30 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition"
+            >
+              <i class="fas fa-magic text-2xl text-green-400"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-3 text-white">
+              Génération de B-Roll
+            </h3>
+            <p class="text-slate-400 leading-relaxed">
+              Il vous manque une image pour illustrer vos propos ? L'IA génère
+              les plans de coupe manquants en temps réel pendant le montage.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-10 border-y border-slate-800 bg-black/40">
+      <div class="container mx-auto px-6 text-center">
+        <p
+          class="text-sm text-slate-500 uppercase tracking-widest mb-6 font-bold"
+        >
+          Optimisé pour
+        </p>
+        <div
+          class="flex flex-wrap justify-center gap-12 text-slate-600 text-3xl opacity-60 grayscale hover:grayscale-0 transition duration-500"
+        >
+          <i class="fab fa-youtube hover:text-red-600"></i>
+          <i class="fab fa-tiktok hover:text-pink-500"></i>
+          <i class="fab fa-instagram hover:text-purple-600"></i>
+          <i class="fab fa-twitch hover:text-purple-400"></i>
+        </div>
+      </div>
+    </section>
+
+    <footer
+      class="bg-black py-12 border-t border-slate-800 text-slate-400 text-sm"
+    >
+      <div
+        class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8 mb-8"
+      >
+        <div class="col-span-1 md:col-span-1">
+          <h4 class="text-white font-bold text-lg mb-4">AETHER CUT</h4>
+          <p class="text-slate-500 mb-4">
+            L'outil de montage ultime pour la nouvelle génération de créateurs.
+          </p>
+          <div class="flex space-x-4">
+            <a href="#" class="hover:text-blue-400"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a href="#" class="hover:text-blue-400"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" class="hover:text-blue-400"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-white font-bold mb-4">Produit</h4>
+          <ul class="space-y-2">
+            <li>
+              <a href="products.html" class="hover:text-blue-400"
+                >Fonctionnalités</a
+              >
+            </li>
+            <li>
+              <a href="products.html" class="hover:text-blue-400">Tarifs</a>
+            </li>
+            <li>
+              <a href="products.html" class="hover:text-blue-400">Roadmap</a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-white font-bold mb-4">Légal</h4>
+          <ul class="space-y-2">
+            <li>
+              <a href="legal.html#mentions" class="hover:text-blue-400"
+                >Mentions Légales</a
+              >
+            </li>
+            <li>
+              <a href="legal.html#cgu" class="hover:text-blue-400">CGU</a>
+            </li>
+            <li>
+              <a href="legal.html#cgv" class="hover:text-blue-400">CGV</a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-white font-bold mb-4">Confidentialité</h4>
+          <ul class="space-y-2">
+            <li>
+              <a href="legal.html#confidentialite" class="hover:text-blue-400"
+                >Politique de Confidentialité</a
+              >
+            </li>
+            <li>
+              <a href="legal.html#cookies" class="hover:text-blue-400"
+                >Gestion des Cookies</a
+              >
+            </li>
+            <li>
+              <a href="contact.html" class="hover:text-blue-400"
+                >Nous contacter</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="text-center pt-8 border-t border-slate-900 text-slate-600">
+        &copy; 2024 Aether Cut AI SAS. Tous droits réservés.
+      </div>
+    </footer>
+    <script>
+      // Lecture de la pub vidéo au clic sur le bouton / overlay
+      document.addEventListener("DOMContentLoaded", function () {
+        const video = document.getElementById("pub-video");
+        const overlay = document.getElementById("video-overlay");
+        const playButton = document.getElementById("video-play-button");
+
+        if (video && overlay && playButton) {
+          const startVideo = () => {
+            overlay.style.display = "none";
+            video.play().catch(() => {
+              // En cas de blocage par le navigateur, on ré-affiche les contrôles seulement
+              overlay.style.display = "none";
+            });
+          };
+
+          overlay.addEventListener("click", startVideo);
+          playButton.addEventListener("click", (e) => {
+            e.stopPropagation();
+            startVideo();
+          });
+        }
+      });
+    </script>
+  </body>
+</html>
